@@ -8,7 +8,7 @@ I'm a lead full-stack software engineer and solutions architect based in Bangkok
 
 | Project | What it does |
 | --- | --- |
-| **[UML Studio](https://umlstudio.vercel.app/)** | A diagrams-as-code editor and whiteboard with live preview, supporting Mermaid, PlantUML, Graphviz, D2, and BPMN. |
+| **[UML Studio](https://github.com/tahmidbintaslim/umlstudio)** | A diagrams-as-code editor and whiteboard with live preview, supporting Mermaid, PlantUML, Graphviz, D2, and BPMN. |
 | **[HatchLock](https://github.com/tahmidbintaslim/HatchLock)** | A local Claude Code plugin that catches new type-checking shortcuts instead of letting them hide errors. |
 | **[go-anything](https://github.com/tahmidbintaslim/go-anything)** | Migrate legacy HTTP apps to Go one route at a time and compare responses as you go. |
 | **[Shikhbo AI](https://github.com/tahmidbintaslim/Shikhbo-AI)** | A bilingual homework tutor prototype for students in Bangladesh, with textbook lookup and step-by-step explanations. |

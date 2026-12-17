@@ -4,20 +4,29 @@ I'm a lead full-stack software engineer and solutions architect based in Bangkok
 
 **[Portfolio](https://tahmid.space)** · **[LinkedIn](https://www.linkedin.com/in/tahmid-bin-taslim/)**
 
-## Featured projects
+## What I'm building
 
-| Project | What it does |
+| Product | What it does |
 | --- | --- |
 | **[UML Studio](https://github.com/tahmidbintaslim/umlstudio)** | A diagrams-as-code editor and whiteboard with live preview, supporting Mermaid, PlantUML, Graphviz, D2, and BPMN. |
+| **[Cueframe](https://cueframe.tahmid.space/)** | Turns a narrated screen recording into timestamped revisions and a patch you review before applying. |
+| **[Unsubie](https://unsubie.vercel.app/)** | A browser extension that clicks Unsubscribe for each sender on Gmail's Manage subscriptions page. No Gmail API, no server. |
+| **[SignedScope](https://signedscope.tahmid.space/)** | Clients approve each line of a project scope and sign; every extra becomes a priced change. |
 | **[HatchLock](https://github.com/tahmidbintaslim/HatchLock)** | A local Claude Code plugin that catches new type-checking shortcuts instead of letting them hide errors. |
 | **[go-anything](https://github.com/tahmidbintaslim/go-anything)** | Migrate legacy HTTP apps to Go one route at a time and compare responses as you go. |
-| **[Shikhbo AI](https://github.com/tahmidbintaslim/Shikhbo-AI)** | A bilingual homework tutor prototype for students in Bangladesh, with textbook lookup and step-by-step explanations. |
-| **[Peace AI](https://github.com/tahmidbintaslim/Peace-AI)** | A Flutter app and MCP server for searching Quran and hadith references in Bangla or English. |
+| **[Omni Publish MCP](https://github.com/tahmidbintaslim/omni-publish-mcp)** | A local-first Markdown and MDX publishing MCP server and Claude Code plugin. |
 
 ### UI libraries
 
 - **[Tapas UI](https://tapasui.tahmid.space/)**: Copy-paste marketing and SaaS sections for Next.js and shadcn/ui.
 - **[Sorbet UI](https://sorbetui.tahmid.space/)**: A Material UI component library with design tokens, themes, and interactive examples.
+
+### AI apps in Bangla and English
+
+- **[Shikhbo AI](https://github.com/tahmidbintaslim/Shikhbo-AI)**: A bilingual homework tutor prototype for students in Bangladesh.
+- **[Peace AI](https://github.com/tahmidbintaslim/Peace-AI)**: A Flutter app and MCP server for searching Quran and hadith references.
+
+I also run **[DevsAround](https://www.devsaround.com/)**, a small software studio. All my products live on [tahmid.space](https://tahmid.space).
 
 ## Latest writing
 

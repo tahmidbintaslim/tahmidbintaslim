@@ -8,7 +8,7 @@ Lead full stack software engineer and solutions architect in Bangkok. I build ec
 
 | Where | What I built |
 | --- | --- |
-| **Marion's Kitchen Group** (2024 to now) | Storefronts, Shopify apps and internal tools for the group's food and kitchenware brands. I lead a squad of four. |
+| **Marion's Kitchen Group** (2024 to now) | Shopify storefronts, custom apps and supporting services for the group's food and kitchenware brands. |
 | **Trienpont International** (2023 to 2024) | [Amazing Properties](https://amazingproperties.org/): real estate search with Algolia, map search and a backend-for-frontend layer. |
 | **Relevant Audience** (2021 to 2023) | Thailand's TCAS university admission eligibility platform, built in a two-person team. |
 

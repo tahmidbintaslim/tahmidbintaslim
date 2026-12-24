@@ -2,7 +2,7 @@
 
 Lead full stack software engineer and solutions architect in Bangkok. I build ecommerce and platform software at Marion's Kitchen Group, and ship my own developer tools, UI libraries and AI apps on the side.
 
-**[tahmid.space](https://tahmid.space)** · **[LinkedIn](https://www.linkedin.com/in/tahmid-bin-taslim/)** · **[X](https://x.com/tahmidspace)** · **[Email](mailto:tahmidbintaslimrafi@gmail.com)**
+**[tahmid.space](https://tahmid.space)** · **[LinkedIn](https://www.linkedin.com/in/tahmid-bin-taslim/)** · **[X](https://x.com/tahmidspace)** · **[Contact](https://tahmid.space/#contact)**
 
 ## Work
 

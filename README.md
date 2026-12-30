@@ -1,8 +1,26 @@
-# Tahmid Rafi
+# Hi, I'm Tahmid 👋
 
-Lead full stack software engineer and solutions architect in Bangkok. I build ecommerce and platform software at Marion's Kitchen Group, and ship my own developer tools, UI libraries and AI apps on the side.
+Bangkok 🇹🇭 | Lead full stack software engineer and solutions architect at Marion's Kitchen Group
+
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vue 3](https://img.shields.io/badge/-Vue%203-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Shopify](https://img.shields.io/badge/-Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![MCP](https://img.shields.io/badge/-MCP-111111?style=flat-square)
+
+> I build ecommerce and platform software at work, and ship my own developer tools, UI libraries and AI apps on the side.
 
 **[tahmid.space](https://tahmid.space)** · **[LinkedIn](https://www.linkedin.com/in/tahmid-bin-taslim/)** · **[X](https://x.com/tahmidspace)** · **[Contact](https://tahmid.space/#contact)**
+
+## Current projects
+
+- **[Cueframe](https://github.com/tahmidbintaslim/cueframe)** · [site](https://cueframe.tahmid.space) - Record a narrated screen review and get a timestamped checklist, a GitHub issue draft or a Git patch. ![](https://img.shields.io/github/stars/tahmidbintaslim/cueframe?style=flat&color=222&logo=github&label=)
+- **[UML Studio](https://github.com/tahmidbintaslim/umlstudio)** · [site](https://umlstudio.tahmid.space) - A diagrams-as-code editor and whiteboard with live preview for Mermaid, PlantUML, Graphviz, D2 and BPMN. ![](https://img.shields.io/github/stars/tahmidbintaslim/umlstudio?style=flat&color=222&logo=github&label=)
+- **[HatchLock](https://github.com/tahmidbintaslim/HatchLock)** · [site](https://hatchlock.tahmid.space) - Catches new type-checker suppressions in AI-written edits before the file changes. ![](https://img.shields.io/github/stars/tahmidbintaslim/HatchLock?style=flat&color=222&logo=github&label=)
+- **[go-anything](https://github.com/tahmidbintaslim/go-anything)** · [site](https://go-anything.tahmid.space) - Move a legacy HTTP app to Go one route at a time, with recorded-traffic parity checks. ![](https://img.shields.io/github/stars/tahmidbintaslim/go-anything?style=flat&color=222&logo=github&label=)
+- **[Offerbase](https://github.com/tahmidbintaslim/offerbase)** · [site](https://offerbase.tahmid.space) - Open-source job search workspace: tracker, career evidence and resumes built only from that evidence. ![](https://img.shields.io/github/stars/tahmidbintaslim/offerbase?style=flat&color=222&logo=github&label=)
+- **[Omni Publish MCP](https://github.com/tahmidbintaslim/omni-publish-mcp)** · [site](https://omni.tahmid.space) - Local MCP server that turns Markdown and MDX posts into drafts for DEV, Hashnode and Buffer. ![](https://img.shields.io/github/stars/tahmidbintaslim/omni-publish-mcp?style=flat&color=222&logo=github&label=)
+- **[Unsubie](https://github.com/tahmidbintaslim/unsubie)** · [site](https://unsubie.tahmid.space) - Bulk-unsubscribe from Gmail newsletters in one click. Chrome and Firefox extension, no Gmail API. ![](https://img.shields.io/github/stars/tahmidbintaslim/unsubie?style=flat&color=222&logo=github&label=)
+- **[Tapas UI](https://github.com/tahmidbintaslim/tapas-ui)** · [site](https://tapas.tahmid.space) - Free waitlist, pricing and hero sections for Next.js and shadcn/ui. ![](https://img.shields.io/github/stars/tahmidbintaslim/tapas-ui?style=flat&color=222&logo=github&label=)
+- **[Sorbet UI](https://github.com/tahmidbintaslim/sorbet-ui)** · [site](https://sorbet.tahmid.space) - A light and dark theme plus 30 React components for Material UI with one variant, color and size API. ![](https://img.shields.io/github/stars/tahmidbintaslim/sorbet-ui?style=flat&color=222&logo=github&label=)
+- **[Ramadan Planner](https://github.com/tahmidbintaslim/Ramadan-Planner)** · [site](https://ramadan.tahmid.space) - Bangla-first Ramadan companion: prayer, sehri and iftar times, a daily planner, Quran and duas. ![](https://img.shields.io/github/stars/tahmidbintaslim/Ramadan-Planner?style=flat&color=222&logo=github&label=)
+- **[SignedScope](https://signedscope.tahmid.space)** _(closed source)_ - Clients approve each line of the scope and sign. Every extra becomes a priced change.
 
 ## Work
 
@@ -12,20 +30,12 @@ Lead full stack software engineer and solutions architect in Bangkok. I build ec
 | **Trienpont International** (2023 to 2024) | [Amazing Properties](https://amazingproperties.org/): real estate search with Algolia, map search and a backend-for-frontend layer. |
 | **Relevant Audience** (2021 to 2023) | Thailand's TCAS university admission eligibility platform, built in a two-person team. |
 
-Stack: Vue 3, React, TypeScript, Python (FastAPI, Django), Node.js, PostgreSQL, Redis, AWS, Shopify.
+## What I'm building around
 
-## Products
-
-| Product | What it does |
-| --- | --- |
-| **[Cueframe](https://cueframe.tahmid.space)** · [source](https://github.com/tahmidbintaslim/cueframe) | Record a narrated screen review and get a timestamped checklist, a GitHub issue draft or a Git patch. |
-| **[UML Studio](https://umlstudio.tahmid.space)** · [source](https://github.com/tahmidbintaslim/umlstudio) | A diagrams-as-code editor and whiteboard with live preview for Mermaid, PlantUML, Graphviz, D2 and BPMN. |
-| **[HatchLock](https://hatchlock.tahmid.space)** · [source](https://github.com/tahmidbintaslim/HatchLock) | A local Claude Code plugin that catches new type-checking shortcuts instead of letting them hide errors. |
-| **[SignedScope](https://signedscope.tahmid.space)** | Clients approve each line of the scope and sign. Every extra becomes a priced change. |
-| **[Tapas UI](https://tapas.tahmid.space)** · [source](https://github.com/tahmidbintaslim/tapas-ui) | Copy-paste marketing and SaaS sections for Next.js and shadcn/ui. |
-| **[Sorbet UI](https://sorbet.tahmid.space)** · [source](https://github.com/tahmidbintaslim/sorbet-ui) | A Material UI component library with design tokens, themes and interactive examples. |
-| **[Ramadan Planner](https://ramadan.tahmid.space)** · [source](https://github.com/tahmidbintaslim/Ramadan-Planner) | A Bangla-first Ramadan planner with prayer times, daily content and reminders. |
-| **[go-anything](https://go-anything.tahmid.space)** · [source](https://github.com/tahmidbintaslim/go-anything) | Migrate legacy HTTP apps to Go one route at a time and compare responses as you go. |
+- Shopify apps, checkout tools and storefronts that real stores run on
+- MCP servers, Claude Code plugins and tools that keep coding agents honest
+- UI libraries for Next.js, shadcn/ui and Material UI
+- Bangla-first apps for learners and families
 
 ## Latest writing
 
@@ -36,6 +46,10 @@ Stack: Vue 3, React, TypeScript, Python (FastAPI, Django), Node.js, PostgreSQL, 
 - [OpenClaw In Action](https://blog.cubed.run/openclaw-in-action-ead22260f2d3)
 - [AI Era for Shopify merchants](https://dev.to/tahmidbintaslim/ai-era-for-shopify-merchants-bk5)
 <!-- BLOG-POST-LIST:END -->
+
+## GitHub activity
+
+![GitHub contribution graph](https://ghchart.rshah.org/222222/tahmidbintaslim)
 
 ## Connect
 
